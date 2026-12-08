@@ -1,104 +1,151 @@
-# Hi there, I'm Lana! 👋
-
-<h3 align="center">
-  a.k.a. <a href="https://github.com/Lnnaaa">Grimkithh</a> — Game Developer, Animator & Backend Engineer
-</h3>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00A2FF,100:7B61FF&height=230&section=header&text=Lana&fontSize=72&fontColor=FFFFFF&animation=fadeIn&desc=Game%20Developer%20%E2%80%A2%20Animator%20%E2%80%A2%20Backend%20Engineer&descSize=18&descAlignY=70&descColor=0D1117" alt="Lana" />
+</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Luau-00A2FF?style=for-the-badge&logo=luau&logoColor=white" />
-  <img src="https://img.shields.io/badge/Roblox%20Studio-000000?style=for-the-badge&logo=roblox-studio&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
+  <a href="https://github.com/Lnnaaa">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=800&color=00A2FF&center=true&vCenter=true&width=800&lines=%24+whoami+%3E+Lana+a.k.a.+Grimkithh;%24+role+%3E+Game+Developer+%7C+Animator;%24+focus+%3E+Luau+%2B+Backend+Systems;%24+mission+%3E+Build%2C+animate%2C+ship" alt="Typing SVG" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://www.roblox.com/users/389011454/profile"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Ffriends.roblox.com%2Fv1%2Fusers%2F389011454%2Ffollowers%2Fcount&query=%24.count&label=Roblox%20Followers&style=for-the-badge&color=00A2FF&labelColor=0D1117&logo=roblox&logoColor=white" alt="Roblox Followers" /></a>
+  <a href="https://github.com/Lnnaaa?tab=followers"><img src="https://img.shields.io/github/followers/Lnnaaa?label=Github%20Followers&style=for-the-badge&color=7B61FF&labelColor=0D1117&logo=github&logoColor=white" alt="Github Followers" /></a>
+</p>
+
+<p align="center">
+  Focused on <b>Gameplay Systems</b>, <b>Backend Development</b>, and building <b>development tools</b> in Luau.
 </p>
 
 ---
 
-### 🧩 About Me
+## 🧠 `whoami`
 
-- 🎮 **Game Developer** — Building gameplay systems, development tools, and custom engines using Luau and Roblox Studio.
-- 🎨 **Animator & UGC Creator** — Creating animations and user-generated content for Roblox.
-- ⚙️ **Backend Engineer** — Developing server-side systems, APIs, and data management solutions.
-- 🚀 Exploring opportunities beyond Roblox and expanding into the broader software development industry.
-- 🌱 Informatics Engineering student who enjoys learning and experimenting with new technologies.
+```yaml
+name      : Lana
+alias     : Grimkithh
+role      : Game Developer • Animator & UGC Creator • Backend Engineer
+education : Informatics Engineering student
+roblox    : https://www.roblox.com/users/389011454/profile
+focus     : Gameplay Systems & Custom Engines - Animation & UGC for Roblox - Server-side Systems, APIs & Data Management
+motto     : "Building systems, creating experiences, and turning ideas into reality."
+```
 
 ---
 
-### 🛠️ Tech Stack
+## ⚡ Currently
 
-**Game Development**
+- 🎮 Building gameplay systems, development tools, and custom engines with **Luau** and **Roblox Studio**
+- 🎨 Creating animations and user-generated content for **Roblox**
+- 🚀 Exploring opportunities beyond Roblox and into the broader software development industry
+- 🌱 Learning and experimenting with new technologies
 
-<p>
-  <!-- <img src="./assets/Studio.png" alt="Roblox Studio" height="32" />
-  <img src="./assets/Luau.png" alt="Luau" height="32" /> -->
-  <!-- <a href="https://create.roblox.com/"></a> -->
-  <img src="https://img.shields.io/badge/Roblox%20Studio-000000?style=for-the-badge&logo=roblox-studio&logoColor=white" />
-  <img src="https://img.shields.io/badge/Luau-00A2FF?style=for-the-badge&logo=luau&logoColor=white" />
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Lnnaaa&theme=tokyonight" alt="GitHub profile details" />
 </p>
 
-**Backend Development**
+<p align="center">
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Lnnaaa&theme=tokyonight" alt="GitHub stats" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Lnnaaa&theme=tokyonight" alt="Most commit language" />
+</p>
+
+<p align="center">
+  <img width="65%" src="https://streak-stats.demolab.com?user=Lnnaaa&theme=tokyonight&hide_border=true&background=0D1117&ring=00A2FF&fire=7B61FF&currStreakLabel=00A2FF&sideLabels=7B61FF&dates=8B949E" alt="GitHub streak" />
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+| Project | What it does |
+| :--- | :--- |
+| 🧵 **Combat & Movement System** | An integrated R6 combat and movement framework built with Luau |
+| 🖥️ **Desktop Modular OS** | A modular desktop/laptop simulation with client-server architecture, applications, and plugins |
+| ⚙️ **Engine System Builder** | An engine simulation featuring electrical, cable, and gear systems |
+| 🔗 **Gear Handler Builder** | A gear and chain system with visual culling optimization |
+| 🥋 **Stickman Typing Fighter** | A typing-based fighting mini-game built with Vanilla JavaScript and Canvas 2D |
+
+---
+
+## 🧰 Tech Stack
+
+**Operating Systems**
+
+<img src="https://skillicons.dev/icons?i=windows,linux" alt="Operating systems" />
+
+**Programming Languages**
 
 <p>
-  <!-- <img src="./assets/Python.png" alt="Python" height="32" />
-  <img src="./assets/Nodejs.png" alt="Node.js" height="32" /> -->
+  <!-- <img src="https://img.shields.io/badge/Luau-0D1117?style=for-the-badge&logo=luau&logoColor=00A2FF" alt="Luau" /> -->
 
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
+  <img src="https://skillicons.dev/icons?i=python,nodejs,lua,js,html,css" alt="Programming languages" />
+</p>
+
+**Dev & Tools**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=robloxstudio,git,docker,github,mongodb,vscode" alt="Dev and tools" />
 </p>
 
 **Animation & Creative Tools**
 
 <p>
-  <!-- <img src="./assets/Blender.png" alt="Blender" height="32" />
-  <img src="./assets/Moho.png" alt="Moho" height="32" /> -->
-
-  <img src="https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white" />
-  <img src="https://img.shields.io/badge/Moho-FF0000?style=for-the-badge&logo=data:image/png;base64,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" />
+  <img src="https://skillicons.dev/icons?i=blender" alt="Blender" />
+  <!-- <img src="https://img.shields.io/badge/Moho-0D1117?style=for-the-badge&logoColor=FF0000" alt="Moho" /> -->
 </p>
 
 ---
 
-### 🧪 Featured Projects
+<!-- ## 🎮 Dev & Creative Arsenal
 
-| Project | Description |
-|:---|:---|
-| 🧵 **Combat & Movement System** | An integrated R6 combat and movement framework built with Luau. |
-| 🖥️ **Desktop Modular OS** | A modular desktop/laptop simulation featuring client-server architecture, applications, and plugins. |
-| ⚙️ **Engine System Builder** | An engine simulation featuring electrical, cable, and gear systems. |
-| 🔗 **Gear Handler Builder** | A gear and chain system with visual culling optimization. |
-| 🥋 **Stickman Typing Fighter** | A typing-based fighting mini-game built with Vanilla JavaScript and Canvas 2D. |
+<p>
+  <img src="https://img.shields.io/badge/Roblox%20Studio-0D1117?style=for-the-badge&logo=robloxstudio&logoColor=00A2FF" alt="Roblox Studio" />
+  <img src="https://img.shields.io/badge/Luau-0D1117?style=for-the-badge&logo=luau&logoColor=7B61FF" alt="Luau" />
+  <img src="https://img.shields.io/badge/Rojo-0D1117?style=for-the-badge&logo=rust&logoColor=00A2FF" alt="Rojo" />
+  <img src="https://img.shields.io/badge/Wally-0D1117?style=for-the-badge&logo=rust&logoColor=7B61FF" alt="Wally" />
+  <img src="https://img.shields.io/badge/Selene-0D1117?style=for-the-badge&logo=rust&logoColor=00A2FF" alt="Selene Linter" />
+  <img src="https://img.shields.io/badge/StyLua-0D1117?style=for-the-badge&logo=rust&logoColor=7B61FF" alt="StyLua Formatter" />
+  <img src="https://img.shields.io/badge/DataStore2-0D1117?style=for-the-badge&logoColor=00A2FF" alt="DataStore / Profile Service" />
+  <img src="https://img.shields.io/badge/RemoteEvents-0D1117?style=for-the-badge&logoColor=7B61FF" alt="RemoteEvents/Functions" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Blender-0D1117?style=for-the-badge&logo=blender&logoColor=00A2FF" alt="Blender" />
+  <img src="https://img.shields.io/badge/Moho-0D1117?style=for-the-badge&logoColor=7B61FF" alt="Moho (Animation)" />
+  <img src="https://img.shields.io/badge/Rigging-0D1117?style=for-the-badge&logoColor=00A2FF" alt="Rigging" />
+  <img src="https://img.shields.io/badge/UGC%20Pipeline-0D1117?style=for-the-badge&logoColor=7B61FF" alt="UGC Pipeline" />
+  <img src="https://img.shields.io/badge/Photography-0D1117?style=for-the-badge&logo=adobelightroom&logoColor=00A2FF" alt="Photography" />
+</p> -->
 
 ---
 
-### 📊 GitHub Statistics
+## 🐍 Contribution Snake
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=Lnnaaa&show_icons=true&theme=dark&rank_icon=github" height="165" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Lnnaaa&layout=compact&theme=dark" height="165" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lnnaaa/Lnnaaa/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Lnnaaa/Lnnaaa/output/github-snake.svg" />
+    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Lnnaaa/Lnnaaa/output/github-snake.svg" />
+  </picture>
 </p>
 
 ---
 
-### 📫 Let's Connect
+## 🌐 Connect
 
 <p align="center">
-  <a href="https://www.roblox.com/users/389011454/profile">
-    <img src="https://img.shields.io/badge/Roblox-00A2FF?style=for-the-badge&logo=roblox&logoColor=white" />
-  </a>
-  <a href="https://discord.com/users/552086701095387137">
-    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
-  </a>
-  <a href="https://www.instagram.com/__lnnaa/">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-  <a href="https://github.com/Lnnaaa">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
+  <a href="https://www.roblox.com/users/389011454/profile"><img src="https://img.shields.io/badge/Roblox-0D1117?style=for-the-badge&logo=roblox&logoColor=00A2FF" alt="Roblox" /></a>
+  <a href="https://discord.com/users/552086701095387137"><img src="https://img.shields.io/badge/Discord-0D1117?style=for-the-badge&logo=discord&logoColor=5865F2" alt="Discord" /></a>
+  <a href="https://www.instagram.com/__lnnaa/"><img src="https://img.shields.io/badge/Instagram-0D1117?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" /></a>
+  <a href="https://github.com/Lnnaaa"><img src="https://img.shields.io/badge/GitHub-Lnnaaa-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
-
----
 
 <p align="center">
-  <i>"Building systems, creating experiences, and turning ideas into reality."</i>
-  <br/><br/>
-  ⭐ Thanks for visiting my profile!
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=1200&color=7B61FF&center=true&vCenter=true&width=720&lines=Building+systems.+Creating+experiences.;Turning+ideas+into+reality.;Thanks+for+visiting+my+profile!" alt="Motto" />
 </p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7B61FF,100:00A2FF&height=130&section=footer" width="100%" alt="Footer" />
