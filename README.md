@@ -90,19 +90,19 @@ return whoami
 <p>
   <!-- <img src="https://img.shields.io/badge/Luau-0D1117?style=for-the-badge&logo=luau&logoColor=00A2FF" alt="Luau" /> -->
 
-  <img src="https://skillicons.dev/icons?i=python,nodejs,lua,js,html,css" alt="Programming languages" />
+  <img src="https://skillicons.dev/icons?i=python,nodejs,lua,cpp,js,html,css" alt="Programming languages" />
 </p>
 
 **Dev & Tools**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=robloxstudio,git,docker,github,mongodb,vscode" alt="Dev and tools" />
+  <img src="https://skillicons.dev/icons?i=robloxstudio,git,docker,github,mongodb,vscode,npm" alt="Dev and tools" />
 </p>
 
 **Animation & Creative Tools**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=blender" alt="Blender" />
+  <img src="https://skillicons.dev/icons?i=blender,photoshop,illustrator" alt="Creative Tools" />
   <!-- <img src="https://img.shields.io/badge/Moho-0D1117?style=for-the-badge&logoColor=FF0000" alt="Moho" /> -->
 </p>
 
