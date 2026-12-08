@@ -138,10 +138,10 @@ motto     : "Building systems, creating experiences, and turning ideas into real
 ## 🌐 Connect
 
 <p align="center">
-  <a href="https://www.roblox.com/users/389011454/profile"><img src="https://img.shields.io/badge/Roblox-Grim-0D1117?style=for-the-badge&logo=roblox&logoColor=00A2FF" alt="Roblox" /></a>
-  <a href="https://discord.com/users/552086701095387137"><img src="https://img.shields.io/badge/Discord-lnnaaa-0D1117?style=for-the-badge&logo=discord&logoColor=5865F2" alt="Discord" /></a>
-  <a href="https://www.instagram.com/__lnnaa/"><img src="https://img.shields.io/badge/Instagram-__lnnaa-0D1117?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" /></a>
-  <a href="https://github.com/Lnnaaa"><img src="https://img.shields.io/badge/GitHub-Lnnaaa-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.roblox.com/users/389011454/profile"><img src="https://img.shields.io/badge/Roblox-0D1117?style=for-the-badge&logo=roblox&logoColor=00A2FF" alt="Roblox" /></a>
+  <a href="https://discord.com/users/552086701095387137"><img src="https://img.shields.io/badge/Discord-0D1117?style=for-the-badge&logo=discord&logoColor=5865F2" alt="Discord" /></a>
+  <a href="https://www.instagram.com/__lnnaa/"><img src="https://img.shields.io/badge/Instagram-0D1117?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" /></a>
+  <a href="https://github.com/Lnnaaa"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
 <p align="center">
