@@ -1,59 +1,65 @@
-# Hi there, I'm Lnaa! 👋
+<h1 align="center">Hi there, I'm Lana 👋</h1>
+<h3 align="center">a.k.a. <a href="#">Grimkithh</a> — Roblox Developer & Creative Freelancer</h3>
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=500&lines=Hello%2C+I](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=24\&duration=3000\&pause=1000\&color=8B5CF6\&center=true\&vCenter=true\&width=500\&lines=Hello%2C+I)'m+Lnaa!;Developer+%26+Code+Enthusiast;Always+Learning+Something+New." alt="Typing SVG" />
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=venom&color=gradient&height=150&section=header&text=Welcome%20to%20my%20Profile&fontSize=30&fontColor=ffffff](https://capsule-render.vercel.app/api?type=venom\&color=gradient\&height=150\&section=header\&text=Welcome%20to%20my%20Profile\&fontSize=30\&fontColor=ffffff)" width="100%" />
-\</p>
-
-## 🧑‍💻 About Me
-
-- 👋 Hi! I'm **Lnaa**.
-- 💻 Interested in programming and software development.
-- 🚀 Building projects and exploring new technologies.
-- 🌱 Always learning, experimenting, and improving.
-- 🎯 Turning ideas into something useful through code.
-
-## 🛠️ Tech Stack
-
-\<p align="center">   \<img src="[https://skillicons.dev/icons?i=js,html,css,lua,rust,git,github,vscode](https://skillicons.dev/icons?i=js,html,css,lua,rust,git,github,vscode)" /> \</p>
-
-## 📌 Featured Projects
-
-| Project                                                            | Description            | Language   |
-| ------------------------------------------------------------------ | ---------------------- | ---------- |
-| [lnnaaa.github.io](https://github.com/Lnnaaa/lnnaaa.github.io)     | Personal website       | CSS        |
-| [Latihan-Javascript](https://github.com/Lnnaaa/Latihan-Javascript) | JavaScript experiments | HTML       |
-| [Discord-Bot](https://github.com/Lnnaaa/Discord-Bot)               | Discord bot project    | JavaScript |
-| [DexExplorerRemake](https://github.com/Lnnaaa/DexExplorerRemake)   | Dex Explorer remake    | Lua        |
-| [Grimverse](https://github.com/Lnnaaa/Grimverse)                   | Development project    | Lua        |
-| [VoiceLab](https://github.com/Lnnaaa/VoiceLab)                     | Voice-related project  | Rust       |
-
-## 📊 GitHub Statistics
-
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Lnnaaa&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=Lnnaaa\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Lnnaaa&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Lnnaaa\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=Lnnaaa&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Lnnaaa\&theme=tokyonight\&hide_border=true)" />
-\</p>
-
-## 🐍 Contribution Graph
-
-\<p align="center">   \<img src="[https://raw.githubusercontent.com/Lnnaaa/Lnnaaa/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Lnnaaa/Lnnaaa/output/github-contribution-grid-snake-dark.svg)" alt="Snake animation" /> \</p>
-
-## 🌐 Connect With Me
-
-\<p align="center">
-&#x20; \<a href="[https://github.com/Lnnaaa](https://github.com/Lnnaaa)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Lnnaaa-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Lnnaaa-181717?style=for-the-badge\&logo=github)" />
-&#x20; \</a>
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Luau-00A2FF?style=for-the-badge&logo=lua&logoColor=white" />
+  <img src="https://img.shields.io/badge/Roblox%20Studio-000000?style=for-the-badge&logo=roblox&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+</p>
 
 ---
 
-\<p align="center">   \<i>"Code. Create. Experiment. Repeat."\</i>   \<br/>\<br/>   ⭐ Thanks for visiting my profile! \</p>
+### 🧩 About Me
+
+- 🎮 Roblox **scripter & map builder** — sistem gameplay, tools, dan engine custom di Luau
+- 🎨 **UGC creator** & **animator** untuk Roblox
+- 📷 **Fotografer lokal**
+- 🚀 Sedang berusaha memasarkan skill ke pasar **USD** di luar ekosistem Roblox
+- 🌱 Mahasiswa Teknik Informatika
+
+---
+
+### 🛠️ Tech Stack
+
+**Game Dev**
+![Roblox](https://img.shields.io/badge/-Roblox-black?style=flat-square&logo=roblox)
+![Luau](https://img.shields.io/badge/-Luau-00A2FF?style=flat-square)
+
+**Web & Scripting**
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+---
+
+### 🧪 Featured Projects
+
+| Project | Deskripsi |
+|---|---|
+| 🧵 **Combat & Movement System** | Sistem combat + movement terintegrasi untuk Roblox (R6), Luau |
+| 🖥️ **Desktop Modular OS** | Sistem desktop/laptop modular di Roblox Studio — client/server, app & plugin architecture |
+| ⚙️ **Engine System Builder** | Simulasi sistem mesin (electrical, cable, gear) di Roblox |
+| 🔗 **Gear Handler Builder** | Sistem gear & rantai dengan visual culling |
+| 🥋 **Stickman Typing Fighter** | Mini-game typing fighter berbasis vanilla JS + Canvas2D |
+
+---
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Lnnaaa&show_icons=true&theme=radical" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lnnaaa&layout=compact&theme=radical" height="165"/>
+</p>
+
+---
+
+### 📫 Let's Connect
+
+<p align="center">
+  <!-- Ganti link di bawah sesuai kontakmu -->
+  <a href="#"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"/></a>
+  <a href="#"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
+  <a href="#"><img src="https://img.shields.io/badge/Fiverr-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white"/></a>
+</p>
