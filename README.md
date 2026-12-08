@@ -21,14 +21,22 @@
 
 ## 🧠 `whoami`
 
-```yaml
-name      : Lana
-alias     : Grimkithh
-role      : Game Developer • Animator & UGC Creator • Backend Engineer
-education : Informatics Engineering student
-roblox    : https://www.roblox.com/users/389011454/profile
-focus     : Gameplay Systems & Custom Engines - Animation & UGC for Roblox - Server-side Systems, APIs & Data Management
-motto     : "Building systems, creating experiences, and turning ideas into reality."
+```lua
+local whoami = {
+    name      = "Lana",
+    alias     = "Grimkithh",
+    role      = "Game Developer • Animator & UGC Creator • Backend Engineer",
+    education = "Informatics Engineering - Polytechnic State of Pontianak",
+    location  = "Pontianak, Kalimantan Barat — Indonesia"
+    focus     = {
+        "Gameplay Systems & Custom Engines",
+        "Animation & UGC for Roblox",
+        "Server-side Systems, APIs & Data Management",
+    },
+    motto     = "Building systems, creating experiences, and turning ideas into reality.",
+}
+
+return whoami
 ```
 
 ---
@@ -45,16 +53,16 @@ motto     : "Building systems, creating experiences, and turning ideas into real
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Lnnaaa&theme=tokyonight" alt="GitHub profile details" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Lnnaaa&theme=transparent" alt="GitHub profile details" />
 </p>
 
 <p align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Lnnaaa&theme=tokyonight" alt="GitHub stats" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Lnnaaa&theme=tokyonight" alt="Most commit language" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Lnnaaa&theme=transparent" alt="GitHub stats" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Lnnaaa&theme=transparent" alt="Most commit language" />
 </p>
 
 <p align="center">
-  <img width="65%" src="https://streak-stats.demolab.com?user=Lnnaaa&theme=tokyonight&hide_border=true&background=0D1117&ring=00A2FF&fire=7B61FF&currStreakLabel=00A2FF&sideLabels=7B61FF&dates=8B949E" alt="GitHub streak" />
+  <img width="65%" src="https://streak-stats.demolab.com?user=Lnnaaa&theme=transparent&hide_border=true&background=0D1117&ring=00A2FF&fire=7B61FF&currStreakLabel=00A2FF&sideLabels=7B61FF&dates=8B949E" alt="GitHub streak" />
 </p>
 
 ---
