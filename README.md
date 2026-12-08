@@ -53,6 +53,8 @@
 
 ### 📊 GitHub Stats
  
+![GitHub stats](https://github-readme-stats-lnnaaa.vercel.app/api?username=lnnaaa&show_icons=true&theme=radical)
+
 <p align="center">
   <img src="https://github-readme-stats-lnnaaa.vercel.app/api?username=lnnaaa&show_icons=true" height="165"/>
   <img src="https://github-readme-stats-lnnaaa.vercel.app/api/top-langs/?username=Lnnaaa&layout=compact&theme=radical" height="165"/>
