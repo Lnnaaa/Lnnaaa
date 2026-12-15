@@ -70,6 +70,10 @@ return whoami
 ## 🚀 Featured Projects
 
 <!-- PROJECTS:START -->
+| Project | What it does |
+| :--- | :--- |
+| [**Thonny-Plugins**](https://github.com/Lnnaaa/Thonny-Plugins) | A collection of VS Code-inspired and productivity plugins for Thonny Python IDE — includes editing shortcuts, find, themes, minimap, integrated shell, autosave, linter, CodeSnap, and Discord RPC. |
+| [**Roblox-Ball-Pool-System**](https://github.com/Lnnaaa/Roblox-Ball-Pool-System) | Plug &amp; play 8-Ball / 9-Ball pool system for Roblox (Luau) with WPA/BCA-style rules, custom physics, matchmaking, DataStore leaderboard, 55+ cue skins, and PC &amp; mobile UI. |
 <!-- PROJECTS:END -->
 
 ---
