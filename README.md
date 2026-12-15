@@ -69,13 +69,8 @@ return whoami
 
 ## 🚀 Featured Projects
 
-| Project | What it does |
-| :--- | :--- |
-| 🧵 **Combat & Movement System** | An integrated R6 combat and movement framework built with Luau |
-| 🖥️ **Desktop Modular OS** | A modular desktop/laptop simulation with client-server architecture, applications, and plugins |
-| ⚙️ **Engine System Builder** | An engine simulation featuring electrical, cable, and gear systems |
-| 🔗 **Gear Handler Builder** | A gear and chain system with visual culling optimization |
-| 🥋 **Stickman Typing Fighter** | A typing-based fighting mini-game built with Vanilla JavaScript and Canvas 2D |
+<!-- PROJECTS:START -->
+<!-- PROJECTS:END -->
 
 ---
 
